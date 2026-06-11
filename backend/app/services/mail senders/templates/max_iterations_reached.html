@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f4f4f5; margin: 0; padding: 40px 20px; color: #27272a; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e4e4e7; border-top: 3px solid #f59e0b; border-radius: 6px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .content { padding: 32px 24px; }
+        .project-line { font-size: 16px; margin-top: 0; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #f4f4f5; color: #18181b; }
+        .data-grid { background-color: #fafafa; border: 1px solid #e4e4e7; border-radius: 4px; padding: 16px; margin: 20px 0; }
+        .data-grid-title { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #71717a; margin-bottom: 12px; font-weight: 600; }
+        .data-row { display: flex; justify-content: space-between; font-size: 14px; padding: 6px 0; border-bottom: 1px solid #f4f4f5; }
+        .data-row:last-child { border-bottom: none; }
+        .btn-download { display: inline-block; background-color: #18181b; color: #ffffff; text-decoration: none; padding: 10px 16px; border-radius: 4px; font-size: 14px; font-weight: 500; margin-top: 16px; }
+        .footer { background-color: #fafafa; border-top: 1px solid #e4e4e7; padding: 16px 24px; font-size: 12px; color: #a1a1aa; text-align: left; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <p class="project-line"><strong>Project:</strong> [Project Name] / [Repository Branch]</p>
+
+            <p style="font-size: 15px; line-height: 1.6;">Vulnerable dependencies were identified and updated. However, the AI agent was unable to resolve all subsequent compilation errors within the maximum allowed iterations ([Max Loop Count]).</p>
+
+            <div class="data-grid">
+                <div class="data-grid-title">Remediation Details</div>
+                <div class="data-row"><span>Vulnerabilities Patched:</span> <strong>[Number]</strong></div>
+                <div class="data-row"><span>Remaining Compile Errors:</span> <strong>[Number of errors]</strong></div>
+                <div class="data-row"><span>Iteration Limit Reached:</span> <strong>Yes</strong></div>
+            </div>
+
+            <div class="data-grid">
+                <div class="data-grid-title">Artifacts for Review</div>
+                <div class="data-row"><span>📄 Updated POM:</span> <strong>[Attached pom.xml]</strong></div>
+                <div class="data-row"><span>📊 Dependency Changes:</span> <strong>[Attached dependency_changes.xlsx]</strong></div>
+            </div>
+
+            <p style="font-size: 14px; color: #3f3f46; margin-top: 24px;"><strong>Next Steps:</strong> Please download the current state of the workspace below to manually resolve the remaining compilation issues.</p>
+
+            <a href="[Download Link]" class="btn-download">🔗 Download Project Workspace (.zip)</a>
+        </div>
+        <div class="footer">
+            To view the agent's attempt history and error logs, click <a href="[Link]" style="color: #71717a;">here</a>.
+        </div>
+    </div>
+</body>
+</html>
